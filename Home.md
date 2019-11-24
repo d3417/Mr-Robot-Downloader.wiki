@@ -44,7 +44,7 @@ Il codice è relativamente semplice, ne incollo un piccolo snippet per far capir
 
 ## Speranze
 
-Io il codice non compilato l'ho testato prima di pubblicarlo e rivisto almeno **8** volte, spero che i Files Binari, specie quelli di Windows, funzionino, altrimenti potete scaricare wget.exe e metterlo nella stessa path del File EXE.
+Io il codice non compilato l'ho testato prima di pubblicarlo e rivisto almeno **8** volte, spero che i Files Binari, specie quelli di Windows, funzionino, altrimenti potete scaricare [wget.exe](https://sourceforge.net/projects/gnuwin32/files/wget/1.11.4-1/wget-1.11.4-1-setup.exe/download?use_mirror=netcologne) e metterlo nella stessa path del File EXE.
 
 ## Ultimi consigli
 
